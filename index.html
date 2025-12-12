@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hola Chef - Restaurant Professionnel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>🌮 Hola Chef</h1>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#petit-dejeuner" class="nav-link">Petit Déjeuner</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-contact">
+                <a href="tel:0609092309" class="phone-btn">
+                    <i class="fas fa-phone"></i> 06 09 09 23 09
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue chez <span class="highlight">Hola Chef</span></h1>
+            <p class="hero-subtitle">Découvrez nos délicieuses spécialités préparées avec passion</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Voir le Menu</a>
+                <a href="tel:0609092309" class="btn btn-secondary">Commander Maintenant</a>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <i class="fas fa-motorcycle"></i>
+                    <span>Livraison Rapide</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-utensils"></i>
+                    <span>Fraîcheur Garantie</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-star"></i>
+                    <span>Qualité Premium</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Notre Menu</h2>
+            <p class="section-subtitle">Des plats délicieux préparés avec des ingrédients frais</p>
+
+            <!-- Category Tabs -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="wraps">Wraps</button>
+                <button class="tab-btn" data-category="tacos">Tacos</button>
+                <button class="tab-btn" data-category="burgers">Burgers</button>
+                <button class="tab-btn" data-category="plats">Plats</button>
+                <button class="tab-btn" data-category="salades">Salades</button>
+                <button class="tab-btn" data-category="panini">Panini</button>
+                <button class="tab-btn" data-category="sandwich">Sandwich</button>
+                <button class="tab-btn" data-category="malibu">Sandwich Malibu</button>
+                <button class="tab-btn" data-category="pasticcio">Pasticcio</button>
+                <button class="tab-btn" data-category="appetizers">Apéritifs</button>
+                <button class="tab-btn" data-category="boissons">Boissons</button>
+            </div>
+
+            <!-- Wraps -->
+            <div class="menu-category active" id="wraps">
+                <h3 class="category-title"><i class="fas fa-burger"></i> Wraps</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Thon</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>22 DH</strong></span>
+                            <span class="price">Avec frites: <strong>28 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Poulet</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>26 DH</strong></span>
+                            <span class="price">Avec frites: <strong>32 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Nugget</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>26 DH</strong></span>
+                            <span class="price">Avec frites: <strong>32 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Viande Hachée</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>26 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Cordon Bleu</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Pops</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Trio</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Mixte</h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>30 DH</strong></span>
+                            <span class="price">Avec frites: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item">
+                        <div class="item-header">
+                            <h4>Merguez <span class="badge-new">NEW</span></h4>
+                        </div>
+                        <div class="item-prices">
+                            <span class="price">Prix sur demande</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tacos -->
+            <div class="menu-category" id="tacos">
+                <h3 class="category-title"><i class="fas fa-taco"></i> Tacos</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Poulet</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Nugget</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>29 DH</strong></span>
+                            <span class="price">Avec frites: <strong>35 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Cordon Bleu</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>30 DH</strong></span>
+                            <span class="price">Avec frites: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Viande Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>30 DH</strong></span>
+                            <span class="price">Avec frites: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Pops</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>30 DH</strong></span>
+                            <span class="price">Avec frites: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Trio</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>30 DH</strong></span>
+                            <span class="price">Avec frites: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Mixte</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>32 DH</strong></span>
+                            <span class="price">Avec frites: <strong>38 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item">
+                        <div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>34 DH</strong></span>
+                            <span class="price">Avec frites: <strong>40 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item featured">
+                        <div class="item-header"><h4>Hola <span class="badge-new">NEW</span></h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>44 DH</strong></span>
+                            <span class="price">Avec frites: <strong>50 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Burgers -->
+            <div class="menu-category" id="burgers">
+                <h3 class="category-title"><i class="fas fa-hamburger"></i> Burgers</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Chicken</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>26 DH</strong></span>
+                            <span class="price">Avec frites: <strong>32 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Viande Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Double Chicken</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>36 DH</strong></span>
+                            <span class="price">Avec frites: <strong>42 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Double V.Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>38 DH</strong></span>
+                            <span class="price">Avec frites: <strong>44 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plats -->
+            <div class="menu-category" id="plats">
+                <h3 class="category-title"><i class="fas fa-plate-wheat"></i> Plats</h3>
+                <div class="menu-grid">
+                    <div class="menu-item"><div class="item-header"><h4>Poulet</h4></div><p class="price"><strong>36 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Viande Hachée</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Nugget</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Pops</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Trio</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Cordon Bleu</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Mixte</h4></div><p class="price"><strong>40 DH</strong></p></div>
+                    <div class="menu-item new-item"><div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div><p class="price"><strong>42 DH</strong></p></div>
+                </div>
+            </div>
+
+            <!-- Salades -->
+            <div class="menu-category" id="salades">
+                <h3 class="category-title"><i class="fas fa-salad"></i> Salades</h3>
+                <div class="menu-grid">
+                    <div class="menu-item"><div class="item-header"><h4>Thon</h4></div><p class="price"><strong>28 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Poulet</h4></div><p class="price"><strong>29 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Nugget</h4></div><p class="price"><strong>30 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Pops</h4></div><p class="price"><strong>30 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Trio</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Cordon Bleu</h4></div><p class="price"><strong>32 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Viande Hachée</h4></div><p class="price"><strong>33 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Mixte</h4></div><p class="price"><strong>34 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Merguez</h4></div><p class="price"><strong>36 DH</strong></p></div>
+                </div>
+            </div>
+
+            <!-- Panini -->
+            <div class="menu-category" id="panini">
+                <h3 class="category-title"><i class="fas fa-bread-slice"></i> Panini</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Thon</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>10 DH</strong></span>
+                            <span class="price">Avec frites: <strong>16 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Omlette</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>10 DH</strong></span>
+                            <span class="price">Avec frites: <strong>16 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Poulet</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>15 DH</strong></span>
+                            <span class="price">Avec frites: <strong>21 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Nugget</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>16 DH</strong></span>
+                            <span class="price">Avec frites: <strong>22 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Viande Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>19 DH</strong></span>
+                            <span class="price">Avec frites: <strong>26 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Mixtte</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>20 DH</strong></span>
+                            <span class="price">Avec frites: <strong>26 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item">
+                        <div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>22 DH</strong></span>
+                            <span class="price">Avec frites: <strong>28 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sandwich -->
+            <div class="menu-category" id="sandwich">
+                <h3 class="category-title"><i class="fas fa-sandwich"></i> Sandwich</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Thon</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>12 DH</strong></span>
+                            <span class="price">Avec frites: <strong>18 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Omlette</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>12 DH</strong></span>
+                            <span class="price">Avec frites: <strong>18 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Poulet</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>17 DH</strong></span>
+                            <span class="price">Avec frites: <strong>23 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Nugget</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>18 DH</strong></span>
+                            <span class="price">Avec frites: <strong>24 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Viande Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>20 DH</strong></span>
+                            <span class="price">Avec frites: <strong>26 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Mixte</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>22 DH</strong></span>
+                            <span class="price">Avec frites: <strong>28 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item">
+                        <div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>24 DH</strong></span>
+                            <span class="price">Avec frites: <strong>30 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sandwich Malibu -->
+            <div class="menu-category" id="malibu">
+                <h3 class="category-title"><i class="fas fa-hotdog"></i> Sandwich Malibu</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Malibu Poulet</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>28 DH</strong></span>
+                            <span class="price">Avec frites: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Malibu Nugget</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>32 DH</strong></span>
+                            <span class="price">Avec frites: <strong>38 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Malibu V.Hachée</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>34 DH</strong></span>
+                            <span class="price">Avec frites: <strong>40 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Cordon Bleu</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>34 DH</strong></span>
+                            <span class="price">Avec frites: <strong>40 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Pops</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>34 DH</strong></span>
+                            <span class="price">Avec frites: <strong>40 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Trio</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>34 DH</strong></span>
+                            <span class="price">Avec frites: <strong>40 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Mixte</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>36 DH</strong></span>
+                            <span class="price">Avec frites: <strong>42 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item new-item">
+                        <div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div>
+                        <div class="item-prices">
+                            <span class="price">Sans frites: <strong>38 DH</strong></span>
+                            <span class="price">Avec frites: <strong>44 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pasticcio -->
+            <div class="menu-category" id="pasticcio">
+                <h3 class="category-title"><i class="fas fa-pizza-slice"></i> Pasticcio</h3>
+                <div class="menu-grid">
+                    <div class="menu-item"><div class="item-header"><h4>Charcuterie</h4></div><p class="price"><strong>30 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Poulet</h4></div><p class="price"><strong>32 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Nugget</h4></div><p class="price"><strong>36 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Pops</h4></div><p class="price"><strong>36 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Trio</h4></div><p class="price"><strong>36 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Cordon Bleu</h4></div><p class="price"><strong>37 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Viand Hachée</h4></div><p class="price"><strong>38 DH</strong></p></div>
+                    <div class="menu-item new-item"><div class="item-header"><h4>Merguez <span class="badge-new">NEW</span></h4></div><p class="price"><strong>40 DH</strong></p></div>
+                </div>
+            </div>
+
+            <!-- Appetizers -->
+            <div class="menu-category" id="appetizers">
+                <h3 class="category-title"><i class="fas fa-drumstick-bite"></i> Les Apéritifs</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Pops</h4></div>
+                        <div class="item-prices">
+                            <span class="price">6 pièces: <strong>25 DH</strong></span>
+                            <span class="price">8 pièces: <strong>29 DH</strong></span>
+                            <span class="price">10 pièces: <strong>32 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Mixte</h4></div>
+                        <div class="item-prices">
+                            <span class="price">6 pièces: <strong>27 DH</strong></span>
+                            <span class="price">8 pièces: <strong>31 DH</strong></span>
+                            <span class="price">10 pièces: <strong>34 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Nugget</h4></div>
+                        <div class="item-prices">
+                            <span class="price">6 pièces: <strong>23 DH</strong></span>
+                            <span class="price">8 pièces: <strong>27 DH</strong></span>
+                            <span class="price">10 pièces: <strong>30 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Trio</h4></div>
+                        <div class="item-prices">
+                            <span class="price">6 pièces: <strong>28 DH</strong></span>
+                            <span class="price">8 pièces: <strong>32 DH</strong></span>
+                            <span class="price">10 pièces: <strong>36 DH</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <h4 class="subtitle">Suppléments</h4>
+                <div class="supplements-grid">
+                    <div class="supplement-item">Fromage: <strong>2 DH</strong></div>
+                    <div class="supplement-item">Sauce: <strong>3 DH</strong></div>
+                    <div class="supplement-item">Frites: <strong>6 DH</strong></div>
+                    <div class="supplement-item">Dind Fumée: <strong>3 DH</strong></div>
+                    <div class="supplement-item">Oeuf: <strong>2 DH</strong></div>
+                    <div class="supplement-item">Mozzarella (50g): <strong>6 DH</strong></div>
+                    <div class="supplement-item">Poulet: <strong>10 DH</strong></div>
+                    <div class="supplement-item">Cordon Bleu: <strong>12 DH</strong></div>
+                    <div class="supplement-item">Viande Hachée (100g): <strong>14 DH</strong></div>
+                </div>
+            </div>
+
+            <!-- Boissons -->
+            <div class="menu-category" id="boissons">
+                <h3 class="category-title"><i class="fas fa-glass-water"></i> Boissons</h3>
+                <h4 class="subtitle">Jus Frais</h4>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Jus d'Orange</h4></div>
+                        <div class="item-prices">
+                            <span class="price">Au Lait: <strong>12 DH</strong></span>
+                            <span class="price">Orangé: <strong>12 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Jus de Banane</h4></div>
+                        <div class="item-prices">
+                            <span class="price"><strong>10 DH</strong></span>
+                            <span class="price">Grand: <strong>14 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Jus de Pomme</h4></div>
+                        <div class="item-prices">
+                            <span class="price"><strong>10 DH</strong></span>
+                            <span class="price">Grand: <strong>13 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Jus de Panache</h4></div>
+                        <div class="item-prices">
+                            <span class="price"><strong>13 DH</strong></span>
+                            <span class="price">Grand: <strong>18 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header"><h4>Jus d'Avocat</h4></div>
+                        <div class="item-prices">
+                            <span class="price"><strong>18 DH</strong></span>
+                            <span class="price">Grand: <strong>23 DH</strong></span>
+                        </div>
+                    </div>
+                    <div class="menu-item"><div class="item-header"><h4>Jus d'Ananas</h4></div><p class="price"><strong>23 DH</strong></p></div>
+                    <div class="menu-item"><div class="item-header"><h4>Jus de Mangue</h4></div><p class="price"><strong>23 DH</strong></p></div>
+                </div>
+                <h4 class="subtitle">Boissons Froides</h4>
+                <div class="supplements-grid">
+                    <div class="supplement-item">Boisson Gazeuse: <strong>6 DH</strong></div>
+                    <div class="supplement-item">Eau Minéral: <strong>3 DH</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Petit Déjeuner Section -->
+    <section id="petit-dejeuner" class="breakfast-section">
+        <div class="container">
+            <h2 class="section-title">Menu Petit Déjeuner</h2>
+            <p class="section-subtitle">Commencez votre journée avec nos délicieux petits déjeuners</p>
+
+            <div class="breakfast-grid">
+                <!-- Plat Halal -->
+                <div class="breakfast-special">
+                    <h3 class="category-title"><i class="fas fa-star"></i> Plat Halal</h3>
+                    <div class="menu-item featured">
+                        <div class="item-header">
+                            <h4>Omelette-Jben-Fromage</h4>
+                        </div>
+                        <p class="description">Luncheon, Dinde fumée Luncheon, Olive noire et verte, Huile d'Olive, Boisson chaud</p>
+                        <p class="price"><strong>19.00 DH</strong></p>
+                    </div>
+                </div>
+
+                <!-- Omelettes -->
+                <div class="breakfast-category">
+                    <h3 class="category-title"><i class="fas fa-egg"></i> Omelette</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item"><div class="item-header"><h4>Normal</h4></div><p class="price"><strong>7.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Luncheon</h4></div><p class="price"><strong>8.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Fromage Rouge</h4></div><p class="price"><strong>10.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Charcuterie</h4></div><p class="price"><strong>10.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Khlii (2 œuf)</h4></div><p class="price"><strong>13.00 DH</strong></p></div>
+                    </div>
+                </div>
+
+                <!-- Pancakes -->
+                <div class="breakfast-category">
+                    <h3 class="category-title"><i class="fas fa-pancakes"></i> Pancake</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item"><div class="item-header"><h4>Miel</h4></div><p class="price"><strong>12.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Nutella</h4></div><p class="price"><strong>15.00 DH</strong></p></div>
+                        <div class="menu-item new-item"><div class="item-header"><h4>Fruits/Miel <span class="badge-new">NEW</span></h4></div><p class="price"><strong>18.00 DH</strong></p></div>
+                        <div class="menu-item"><div class="item-header"><h4>Fruits/Nutella</h4></div><p class="description">4 pièces</p><p class="price"><strong>20.00 DH</strong></p></div>
+                    </div>
+                </div>
+
+                <!-- Supplements -->
+                <div class="breakfast-category">
+                    <h3 class="category-title"><i class="fas fa-plus"></i> Suppléments</h3>
+                    <div class="supplements-grid">
+                        <div class="supplement-item">Fromage: <strong>2.00 DH</strong></div>
+                        <div class="supplement-item">Luncheon: <strong>2.00 DH</strong></div>
+                        <div class="supplement-item">Fromage Rouge: <strong>3.00 DH</strong></div>
+                        <div class="supplement-item">Jben: <strong>3.00 DH</strong></div>
+                        <div class="supplement-item">Charcuterie: <strong>3.00 DH</strong></div>
+                    </div>
+                </div>
+
+                <!-- Boissons Chaudes -->
+                <div class="breakfast-category">
+                    <h3 class="category-title"><i class="fas fa-mug-hot"></i> Boissons Chaudes</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header"><h4>Lait</h4></div>
+                            <div class="item-prices">
+                                <span class="price">Petit: <strong>3.00 DH</strong></span>
+                                <span class="price">Grand: <strong>6.00 DH</strong></span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header"><h4>Thé</h4></div>
+                            <div class="item-prices">
+                                <span class="price">Petit: <strong>2.00 DH</strong></span>
+                                <span class="price">Grand: <strong>4.00 DH</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boissons Froides -->
+                <div class="breakfast-category">
+                    <h3 class="category-title"><i class="fas fa-glass-water"></i> Boissons Froides</h3>
+                    <p class="note">Tous les jus disponibles (voir section Boissons du menu principal)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">À Propos de Hola Chef</h2>
+                    <p>Chez <strong>Hola Chef</strong>, nous sommes passionnés par la création de plats délicieux qui raviront vos papilles. Notre restaurant se spécialise dans une variété de plats rapides et savoureux, préparés avec des ingrédients frais et de qualité.</p>
+                    <p>Que vous ayez envie d'un wrap copieux, d'un tacos savoureux, d'un burger juteux ou d'une salade fraîche, nous avons tout ce qu'il vous faut. Notre menu diversifié s'adapte à tous les goûts et toutes les envies.</p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ingrédients frais et de qualité</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Préparation rapide et soignée</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Service de livraison disponible</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Prix compétitifs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contactez-Nous</h2>
+            <p class="section-subtitle">Nous sommes là pour vous servir</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <a href="tel:0609092309">06 09 09 23 09</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-motorcycle"></i>
+                        <div>
+                            <h4>Livraison</h4>
+                            <p>Service de livraison rapide disponible</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Tous les jours - Contactez-nous pour plus d'informations</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-box">
+                    <h3>Commandez Maintenant !</h3>
+                    <p>Appelez-nous ou passez votre commande en ligne</p>
+                    <a href="tel:0609092309" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i> 06 09 09 23 09
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌮 Hola Chef</h3>
+                    <p>Votre destination pour des repas délicieux et rapides</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#petit-dejeuner">Petit Déjeuner</a></li>
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 06 09 09 23 09</p>
+                    <p><i class="fas fa-motorcycle"></i> Livraison Disponible</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hola Chef. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
